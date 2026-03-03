@@ -1,0 +1,27 @@
+{
+  "name": "aboutme",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/rakarahadyan/aboutme#readme",
+  "bugs": {
+    "url": "https://github.com/rakarahadyan/aboutme/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rakarahadyan/aboutme.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "\t",
+  "main": "app.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
